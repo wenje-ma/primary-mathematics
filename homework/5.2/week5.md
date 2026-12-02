@@ -11,10 +11,10 @@
 ## 练习十一 | 分数的意义和性质
 
 1. 按要求涂色。(图: 两组气球图案)
-$\dfrac{1}{3}$ 涂上红色, 其余 $\dfrac{(\quad)}{(\quad)}$ 涂上你喜欢的颜色。
-$\dfrac{1}{2}$ 涂上绿色, 其余 $\dfrac{(\quad)}{(\quad)}$ 涂上你喜欢的颜色。
+$\dfrac{1}{3}$ 涂上红色, 其余 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ 涂上你喜欢的颜色。
+$\dfrac{1}{2}$ 涂上绿色, 其余 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ 涂上你喜欢的颜色。
 
-2. 一包饼干平均分给 3 人, 每人分得 $\dfrac{(\quad)}{(\quad)}$ 包。如果一包有 12 块, 平均每人分得____块。
+2. 一包饼干平均分给 3 人, 每人分得 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ 包。如果一包有 12 块, 平均每人分得____块。
 
 3. 读出下面的分数, 并写出每个分数的分数单位及分数单位的个数。
 | 分数 | $\dfrac{1}{6}$ | $\dfrac{2}{7}$ | $\dfrac{4}{15}$ | $\dfrac{11}{18}$ | $\dfrac{7}{100}$ |
@@ -42,9 +42,9 @@ $\dfrac{1}{2}$ \quad $\dfrac{1}{3}$ \quad $\dfrac{1}{4}$ \quad $\dfrac{1}{6}$ \q
 24÷25 = \quad 16÷49 = \quad 2÷9 = \quad 11÷12 =
 
 4. 在括号里填上适当的数。
-9 cm = $\dfrac{(\quad)}{(\quad)}$ dm \quad 30 cm = $\dfrac{(\quad)}{(\quad)}$ m \quad 133 dm³ = $\dfrac{(\quad)}{(\quad)}$ m³
-7 dm = $\dfrac{(\quad)}{(\quad)}$ m \quad 56 cm² = $\dfrac{(\quad)}{(\quad)}$ dm² \quad 53 mL = $\dfrac{(\quad)}{(\quad)}$ L
-23 kg = $\dfrac{(\quad)}{(\quad)}$ t \quad 13 秒 = $\dfrac{(\quad)}{(\quad)}$ 分 \quad 48 公顷 = $\dfrac{(\quad)}{(\quad)}$ 平方千米
+9 cm = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ dm \quad 30 cm = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ m \quad 133 dm³ = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ m³
+7 dm = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ m \quad 56 cm² = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ dm² \quad 53 mL = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ L
+23 kg = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ t \quad 13 秒 = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ 分 \quad 48 公顷 = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ 平方千米
 
 5. 81 个月球和 1 个地球的质量相等。月球质量是地球质量的几分之几?
 
@@ -69,18 +69,18 @@ $\dfrac{1}{2}$ \quad $\dfrac{1}{3}$ \quad $\dfrac{1}{4}$ \quad $\dfrac{1}{6}$ \q
 (图: 机器人对话框"两个小题中的单位'1'分别是什么?")
 
 12. 分别选择一个分数, 并在图中涂色表示出来。(图: 两组小旗图案与一排方格)
-$\dfrac{(\quad)}{(\quad)}$ \quad $\dfrac{(\quad)}{(\quad)}$
+$\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad $\dfrac{\left(\quad\right)}{\left(\quad\right)}$
 说一说每个分数的分数单位。你认为分数单位与什么有关?
 
 13. 填空。
 (1) $\dfrac{1}{2}$ 年有 (____) 个月, $\dfrac{3}{4}$ 年有 (____) 个月。
-(2) 一年中, 大月的月份占 $\dfrac{(\quad)}{(\quad)}$, 小月的月份占 $\dfrac{(\quad)}{(\quad)}$。
-(3) 一个星期中, 周六、周日两天占一周的 $\dfrac{(\quad)}{(\quad)}$。
+(2) 一年中, 大月的月份占 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$, 小月的月份占 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$。
+(3) 一个星期中, 周六、周日两天占一周的 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$。
 
 ## 练习十三 | 分数的意义和性质
 
 1. 把一个图形看作单位"1", 用分数表示各图中的涂色部分, 再读一读。(图: 两组图形, 第一组为两个被等分的椭圆, 第二组为五个被等分的菱形)
-$\dfrac{(\quad)}{(\quad)}$ \quad $\dfrac{(\quad)}{(\quad)}$
+$\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad $\dfrac{\left(\quad\right)}{\left(\quad\right)}$
 
 2. 判断下面的说法是否正确, 并说一说你的理由。
 (1) 我吃了一个西瓜的 $\dfrac{5}{4}$。

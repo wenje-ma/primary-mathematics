@@ -46,8 +46,8 @@ $\dfrac{1}{2}$ \quad $\dfrac{1}{5}$ \quad $\dfrac{3}{16}$ \quad $\dfrac{3}{8}$ \
 4. 张叔叔和李叔叔参加工厂的技能比赛。张叔叔加工完所有零件的 $\dfrac{1}{2}$ 时, 李叔叔加工完所有零件的 $\dfrac{3}{5}$。在这段时间里, 谁的比赛成绩更好一些?
 
 5. 把下面每组中的两个分数通分。
-(1) $\dfrac{4}{5}$ = $\dfrac{4×(　)}{5×(　)}$ = $\dfrac{(　)}{(　)}$ \quad $\dfrac{6}{7}$ = $\dfrac{6×(　)}{7×(　)}$ = $\dfrac{(　)}{(　)}$
-(2) $\dfrac{9}{10}$ = $\dfrac{9×(　)}{10×(　)}$ = $\dfrac{(　)}{(　)}$ \quad $\dfrac{3}{4}$ = $\dfrac{3×(　)}{4×(　)}$ = $\dfrac{(　)}{(　)}$
+(1) $\dfrac{4}{5}$ = $\dfrac{4×\left(\right)}{5×\left(\right)}$ = $\dfrac{\left(\right)}{\left(\right)}$ \quad $\dfrac{6}{7}$ = $\dfrac{6×\left(\right)}{7×\left(\right)}$ = $\dfrac{\left(\right)}{\left(\right)}$
+(2) $\dfrac{9}{10}$ = $\dfrac{9×\left(\right)}{10×\left(\right)}$ = $\dfrac{\left(\right)}{\left(\right)}$ \quad $\dfrac{3}{4}$ = $\dfrac{3×\left(\right)}{4×\left(\right)}$ = $\dfrac{\left(\right)}{\left(\right)}$
 
 6. 亚洲陆地面积约占全球陆地面积的 $\dfrac{3}{10}$, 非洲和南美洲的陆地面积分别约占全球陆地面积的 $\dfrac{1}{5}$ 和 $\dfrac{3}{25}$。亚洲、非洲和南美洲这三个洲中, 哪个洲的陆地面积最大? 哪个最小?
 
@@ -79,7 +79,7 @@ $\dfrac{4}{5}$ \quad $\dfrac{11}{12}$ \quad $\dfrac{5}{6}$ \quad $\dfrac{4}{3}$ 
 1. 分别用小数和分数表示下面各图中涂色部分的大小。(图: 三个被等分并涂色的图形)
 (____) = (____) \quad (____) = (____) \quad (____) = (____)
 
-2. (1) 0.8 里面有 8 个 (____) 分之一, 表示 (____) 分之 (____), 化成分数是 $\dfrac{(\quad)}{(\quad)}$。
-(2) 0.05 里面有 5 个 (____) 分之一, 化成分数是 $\dfrac{(\quad)}{(\quad)}$。
-(3) 0.007 里面有 7 个 (____) 分之一, 化成分数是 $\dfrac{(\quad)}{(\quad)}$。
-(4) 0.36 里面有 36 个 (____) 分之一, 化成分数是 $\dfrac{(\quad)}{(\quad)}$。
+2. (1) 0.8 里面有 8 个 (____) 分之一, 表示 (____) 分之 (____), 化成分数是 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$。
+(2) 0.05 里面有 5 个 (____) 分之一, 化成分数是 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$。
+(3) 0.007 里面有 7 个 (____) 分之一, 化成分数是 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$。
+(4) 0.36 里面有 36 个 (____) 分之一, 化成分数是 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$。

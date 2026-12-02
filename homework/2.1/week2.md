@@ -62,7 +62,7 @@ $82-57$  $46-30$  $26+64$  $71-6$
 (2) 93, 86, 79, $\square$, 65, $\square$, $\square$, $\square$.
 
 14. 在 $\square$ 里填上合适的数.
-(图: 三道竖式填空: $5\square+(\ )4=87$; $\square7-2\square=\square2$; $\square\square-2\square=68$)
+(图: 三道竖式填空: $5\square+\left(\,\right)4=87$; $\square7-2\square=\square2$; $\square\square-2\square=68$)
 
 ## 练习四 | 求比一个数多 (少) 几的数
 

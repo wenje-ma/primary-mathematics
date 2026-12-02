@@ -17,7 +17,7 @@ $\frac27+\square=\square$; $\square-\frac39=\square$; $1-\frac15=\square$
 
 7. 工人师傅给一个礼堂铺地砖, 上午铺了 $\frac15$, 下午铺了 $\frac25$. 你能提出什么数学问题?
 
-8. $\frac{(\ )}{5}+\frac{(\ )}{5}=\frac45$  $\frac{(\ )}{9}-\frac{(\ )}{9}=\frac19$
+8. $\frac{\left(\,\right)}{5}+\frac{\left(\,\right)}{5}=\frac45$  $\frac{\left(\,\right)}{9}-\frac{\left(\,\right)}{9}=\frac19$
 共有几种填法?
 
 9. 拿一张长方形的纸对折、再对折……观察并填写下表. 你能发现什么规律?
@@ -28,7 +28,7 @@ $\frac27+\square=\square$; $\square-\frac39=\square$; $1-\frac15=\square$
 
 ## 练习二十二 | 分数的初步认识
 
-1. 把 8 个 $\bigcirc$ 平均分成 4 份, 1 份是 $\bigcirc$ 总数的 $\frac{(\ )}{(\ )}$, 有 ( ) 个; 2 份是 $\bigcirc$ 总数的 $\frac{(\ )}{(\ )}$, 有 ( ) 个.
+1. 把 8 个 $\bigcirc$ 平均分成 4 份, 1 份是 $\bigcirc$ 总数的 $\frac{\left(\,\right)}{\left(\,\right)}$, 有 ( ) 个; 2 份是 $\bigcirc$ 总数的 $\frac{\left(\,\right)}{\left(\,\right)}$, 有 ( ) 个.
 
 2. 涂色表示下面的分数.
 (图: 三组图形, 分别 $\frac34$、$\frac25$、$\frac13$)

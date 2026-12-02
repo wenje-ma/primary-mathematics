@@ -73,10 +73,10 @@ $3\times7-16\bigcirc27$  $45-9\times3\bigcirc5\times8-18$
 算式:
 
 7. 计算.
-$56-(23+8)$  $(24-18)\times9$
-$5\times(28\div7)$  $88-(46-18)$
-$(14+35)\div7$  $36\div(3\times3)$
+$56-\left(23+8\right)$  $\left(24-18\right)\times9$
+$5\times\left(28\div7\right)$  $88-\left(46-18\right)$
+$\left(14+35\right)\div7$  $36\div\left(3\times3\right)$
 
 8. 比较上下两题的运算顺序和计算结果.
 $18+27\div9$  $4\times8-3$
-$(18+27)\div9$  $4\times(8-3)$
+$\left(18+27\right)\div9$  $4\times\left(8-3\right)$

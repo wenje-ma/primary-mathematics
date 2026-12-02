@@ -56,7 +56,7 @@ $\dfrac{4}{11}+\dfrac{2}{11}×\dfrac{11}{6}$ = $\dfrac{6}{11}×\dfrac{11}{6}$ = 
 
 6. 计算下面各题。
 $\dfrac{1}{3}×\dfrac{3}{5}+1$ \quad $\dfrac{5}{7}-\dfrac{5}{9}×\dfrac{5}{7}$ \quad 1-$\\dfrac{5}{7}×\dfrac{21}{25}$
-$\dfrac{1}{2}+\dfrac{5}{4}×\dfrac{4}{5}$ \quad $\dfrac{1}{6}×(5-\dfrac{2}{3})$ \quad $\dfrac{7}{8}×7+\dfrac{3}{8}$
+$\dfrac{1}{2}+\dfrac{5}{4}×\dfrac{4}{5}$ \quad $\dfrac{1}{6}×\left(5-\dfrac{2}{3}\right)$ \quad $\dfrac{7}{8}×7+\dfrac{3}{8}$
 
 7. 计算下面两个图形的面积。(图: 三角形, 底 $\\dfrac{3}{4}$ dm、高 $\\dfrac{4}{9}$ dm; 梯形, 上底 $\\dfrac{11}{18}$ m、下底 $\\dfrac{2}{3}$ m、高 $\\dfrac{8}{9}$ m)
 

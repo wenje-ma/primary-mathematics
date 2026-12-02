@@ -42,7 +42,7 @@ $\dfrac{5}{8}-\dfrac{1}{8}$ \quad $\dfrac{7}{6}-\dfrac{1}{6}$ \quad $\dfrac{17}{
 
 3. 填空。
 $\dfrac{1}{13}+\dfrac{7}{13}$ = (____) \quad $\dfrac{5}{7}-\dfrac{2}{7}$ = (____) \quad $\dfrac{7}{8}+\dfrac{17}{8}$ = (____)
-(____) $-\dfrac{1}{12}$ = $\dfrac{11}{12}$ \quad $\dfrac{7}{5}+(____)$ = $\dfrac{13}{5}$ \quad $\dfrac{7}{5}-(____)$ = $\dfrac{3}{5}$
+(____) $-\dfrac{1}{12}$ = $\dfrac{11}{12}$ \quad $\dfrac{7}{5}+\left(____\right)$ = $\dfrac{13}{5}$ \quad $\dfrac{7}{5}-\left(____\right)$ = $\dfrac{3}{5}$
 
 4. 通过口算把算式填在右面的方框里。(图: 两个方框, 分别等于 $\\dfrac{1}{2}$ 与 $\\dfrac{2}{3}$)
 $\dfrac{1}{4}+\dfrac{1}{4}$ \quad $\dfrac{7}{8}-\dfrac{3}{8}$ \quad $\dfrac{5}{16}+\dfrac{3}{16}$ \quad $\dfrac{7}{12}+\dfrac{1}{12}$
@@ -51,7 +51,7 @@ $\dfrac{8}{9}-\dfrac{2}{9}$ \quad $\dfrac{14}{15}-\dfrac{4}{15}$ \quad $\dfrac{7
 5. 某小学各年级学生人数分布情况如右表。
 | 一 | 二 | 三 | 四 | 五 | 六 |
 |---|---|---|---|---|---|
-| $\dfrac{2}{15}$ | $\dfrac{2}{15}$ | $\dfrac{2}{15}$ | $\dfrac{3}{15}$ | $\dfrac{3}{15}$ | $\dfrac{(\quad)}{(\quad)}$ |
+| $\dfrac{2}{15}$ | $\dfrac{2}{15}$ | $\dfrac{2}{15}$ | $\dfrac{3}{15}$ | $\dfrac{3}{15}$ | $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ |
 (1) 六年级学生人数占全校学生人数的几分之几?
 (2) 一、二年级学生人数共占全校学生人数的几分之几?
 (3) 你还能提出其他数学问题并解答吗?
