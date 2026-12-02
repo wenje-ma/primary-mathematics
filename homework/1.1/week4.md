@@ -29,18 +29,18 @@ $4-2=$  $2+4=$  $7-4=$  $6-4=$
 $5-0=$  $6-3=$  $2+5=$  $5-3=$
 
 11. 填数.
-$6+1=\square$; $5+0=\square$, $5+1=\square$, $5+2=\square$; $4+\square=\square$; $3+\square=\square$ 等 (图: 分支填数)
+$6+1=\sq$; $5+0=\sq$, $5+1=\sq$, $5+2=\sq$; $4+\sq=\sq$; $3+\sq=\sq$ 等 (图: 分支填数)
 
 12. 说一说图的意思, 再计算.
-$5+\square=\square$; $6-\square=\square$.
+$5+\sq=\sq$; $6-\sq=\sq$.
 (图: 小猴搬积木)
 
 ## 练习十 | 6~10 的认识和加减法
 
 1. 左边有 ( ) 条鱼, 右边有 ( ) 条鱼. 一共有几条鱼?
-$\square\bigcirc\square=\square$(条)
+$\sq\bigcirc\sq=\sq$(条)
 一共有 ( ) 个苹果, 树上有 ( ) 个苹果. 摘了几个苹果?
-$\square\bigcirc\square=\square$(个)
+$\sq\bigcirc\sq=\sq$(个)
 (图: 鱼缸中的鱼、苹果树)
 
 2. $7-4=$  $2+5=$  $6-2=$
@@ -49,14 +49,14 @@ $2+3=$  $6+0=$  $4+3=$
 3. 拿出点子卡片, 每次盖住一部分, 说出一个减法算式. 再换成, 照样子说一说.
 
 4. 说一说图里有什么, 要解决什么问题, 再解答.
-$\square\bigcirc\square=\square$(个); $\square\bigcirc\square=\square$(朵).
+$\sq\bigcirc\sq=\sq$(个); $\sq\bigcirc\sq=\sq$(朵).
 (图: 手形与花)
 
 5. $1+5=$  $5-1=$  $4+3=$  $7+0=$  $7-6=$
 $4+2=$  $2+5=$  $6-6=$  $3+3=$  $2+2=$
 
 6. 说出要解决的问题, 再解答.
-$\square\bigcirc\square=\square$(朵); $\square\bigcirc\square=\square$(个); $\square\bigcirc\square=\square$(朵); $\square\bigcirc\square=\square$(个).
+$\sq\bigcirc\sq=\sq$(朵); $\sq\bigcirc\sq=\sq$(个); $\sq\bigcirc\sq=\sq$(朵); $\sq\bigcirc\sq=\sq$(个).
 (图: 摘花、搬柴、摘梨的场景)
 
 ## 练习十一 | 6~10 的认识和加减法

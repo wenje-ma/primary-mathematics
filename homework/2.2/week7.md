@@ -2,26 +2,26 @@
 
 ## 练习十三 | 混合运算
 
-4. 小明在计算 "$6+\square\times5$" 时弄错了运算顺序, 先算加法后算乘法, 结果得数是 40. 正确的得数是多少?
+4. 小明在计算 "$6+\sq\times5$" 时弄错了运算顺序, 先算加法后算乘法, 结果得数是 40. 正确的得数是多少?
 
 ## 练习十四 | 有余数的除法
 
 1. 有 21 个窝头, 选一种装法圈一圈, 填一填.
 装法 1、装法 2、装法 3
 我选装法 ( ). 按这种装法, 这些窝头可以装 ( ) 袋, 还剩 ( ) 个.
-$21\div\square=\square$(袋)……$\square$(个)
+$21\div\sq=\sq$(袋)……$\sq$(个)
 
 2. 17 个草莓, 平均分给 3 只小刺猬.
 每只小刺猬分到 ( ) 个, 还剩 ( ) 个.
-$17\div3=\square$(个)……$\square$(个)
+$17\div3=\sq$(个)……$\sq$(个)
 
 3. 把 14 根棒棒糖平均装到 4 个盒子里.
 (图: 竖式 $4\bar{)14}$)
 你能说出竖式中每个数的含义吗?
 
-4. $\square$ 里最大能填几?
-$\square\times6<57$  $\square\times7<43$  $38>\square\times5$
-$\square\times4<31$  $\square\times8<26$  $60>\square\times9$
+4. $\sq$ 里最大能填几?
+$\sq\times6<57$  $\sq\times7<43$  $38>\sq\times5$
+$\sq\times4<31$  $\sq\times8<26$  $60>\sq\times9$
 
 5. (1) 26 里面最多有 ( ) 个 3. (图: $3\bar{)26}$)
 (2) 27 里面最多有 ( ) 个 5. (图: $5\bar{)27}$)
@@ -32,7 +32,7 @@ $9\bar{)38}$  $5\bar{)30}$  $8\bar{)33}$  $7\bar{)40}$  $7\bar{)53}$  $9\bar{)80
 讨论: 怎样能很快想出商?
 
 7. 下面的计算对吗? 把不对的改正过来.
-$49\div6=8$  $36\div7=4\cdots\cdots8$
+$49\div6=8$  $36\div7=4\cd\cd8$
 
 8. 用竖式计算.
 $9\div2=$  $25\div4=$  $27\div5=$  $38\div6=$
@@ -47,19 +47,19 @@ $7\times6+4=$  $5\times5+3=$  $8\times9+2=$
 计算后, 仔细观察每组的上下两题, 你发现了什么? 你能写出一组这样的算式吗?
 
 11. 下面的计算对吗? 对的在 ( ) 里画 "√", 把不对的改正.
-(1) $46\div5=8\cdots\cdots6$ ( )
-(2) $63\div8=7\cdots\cdots7$ ( )
+(1) $46\div5=8\cd\cd6$ ( )
+(2) $63\div8=7\cd\cd7$ ( )
 (3) $6\times4+8=32$ ( )
 
 12. 有 12 个羽毛球, 平均分给 5 人, 每人分到 ( ) 个, 还剩 ( ) 个.
-$12\div5=\square$(个)……$\square$(个)
+$12\div5=\sq$(个)……$\sq$(个)
 
 13. 有一箱矿泉水, 平均分给 9 人, 每人分到几瓶? 还剩几瓶?
-$24\div9=\square$(瓶)……$\square$(瓶)
+$24\div9=\sq$(瓶)……$\sq$(瓶)
 
-14. 在右边的算式中, 余数最大是几? $\square\div8=\square\cdots\cdots\square$
+14. 在右边的算式中, 余数最大是几? $\sq\div8=\sq\cd\cd\sq$
 
-15. 在 $\square$ 里填上适当的数. $\square\div\square=6\cdots\cdots1$
+15. 在 $\sq$ 里填上适当的数. $\sq\div\sq=6\cd\cd1$
 你能想出几种不同的填法?
 
 ## 练习十五 | 有余数的除法
@@ -70,6 +70,6 @@ $24\div9=\square$(瓶)……$\square$(瓶)
 (图: 书店, 我带了 23 元 / 25 元)
 
 3. 直接写出下面各题的商和余数.
-$33\div8=\square\cdots\cdots\square$  $34\div5=\square\cdots\cdots\square$
-$64\div9=\square\cdots\cdots\square$  $28\div3=\square\cdots\cdots\square$
-$45\div7=\square\cdots\cdots\square$  $52\div6=\square\cdots\cdots\square$
+$33\div8=\sq\cd\cd\sq$  $34\div5=\sq\cd\cd\sq$
+$64\div9=\sq\cd\cd\sq$  $28\div3=\sq\cd\cd\sq$
+$45\div7=\sq\cd\cd\sq$  $52\div6=\sq\cd\cd\sq$

@@ -61,8 +61,8 @@ $63\div9=$  $35-7=$  $6\times8=$  $18\div2=$
 $18+9=$  $21\div3=$  $36\div4=$  $48\div8=$
 
 9. 你能填出哪些不同的算式? 你有什么发现?
-$7\times\square=\square$  $\square\times8=\square$  $\square\times9=\square$
-$\square\div\square=7$  $\square\div\square=8$  $\square\div\square=9$
+$7\times\sq=\sq$  $\sq\times8=\sq$  $\sq\times9=\sq$
+$\sq\div\sq=7$  $\sq\div\sq=8$  $\sq\div\sq=9$
 
 ## 练习九 | 表内除法 (二)
 

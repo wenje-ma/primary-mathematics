@@ -3,12 +3,12 @@
 ## 练习三 | 表内除法 (一)
 
 4. 每盏路灯装 2 个节能灯泡, 右边这些节能灯泡可以装 ( ) 盏这样的路灯.
-$\square\div\square=\square$
+$\sq\div\sq=\sq$
 (图: 一排节能灯泡)
 
 5. 圈一圈, 填一填.
-(1) 24 里面有 ( ) 个 4. $\square\div\square=\square$
-(2) 20 里面有 ( ) 个 5. $\square\div\square=\square$
+(1) 24 里面有 ( ) 个 4. $\sq\div\sq=\sq$
+(2) 20 里面有 ( ) 个 5. $\sq\div\sq=\sq$
 (图: 24 个桃、20 只蝴蝶)
 
 6. 写出除法算式.
@@ -18,7 +18,7 @@ $\square\div\square=\square$
 (4) 把 20 个饺子平均分成 5 份, 每份有 (4) 个.
 
 7. 用小棒摆一摆, 再填上得数.
-$14\div7=\square$  $8\div2=\square$  $18\div9=\square$  $24\div6=\square$
+$14\div7=\sq$  $8\div2=\sq$  $18\div9=\sq$  $24\div6=\sq$
 
 8. 看图写出乘法算式和除法算式.
 (图: 6 串玉米)
@@ -34,10 +34,10 @@ $14\div7=\square$  $8\div2=\square$  $18\div9=\square$  $24\div6=\square$
 
 ## 练习四 | 表内除法 (一)
 
-1. (图: 6 个气球) $6\div3=\square$
+1. (图: 6 个气球) $6\div3=\sq$
 
 2. 有 ( ) 棵黄瓜苗, ( ) 个花盆. 平均每盆种几棵?
-$\square\div\square=\square$
+$\sq\div\sq=\sq$
 (图: 黄瓜苗与花盆)
 
 3. 连一连.
@@ -54,9 +54,9 @@ $4\div4=$  $6\div1=$
 
 5. 看图列式并计算.
 (图: 4 串糖葫芦)
-$\square\times\square=\square$
-$\square\div\square=\square$
-$\square\div\square=\square$
+$\sq\times\sq=\sq$
+$\sq\div\sq=\sq$
+$\sq\div\sq=\sq$
 
 6. 口算.
 $18\div3=$  $18\div6=$  $9\div3=$  $30\div5=$

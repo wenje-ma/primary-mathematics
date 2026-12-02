@@ -24,11 +24,11 @@ $79\times4$  $426\times7$  $205\times8$  $380\times2$
 第一个问题计算 $200\times2$, 可以口算出来.
 第二个问题计算 6 个年级的学生数是 $136\times6$, 用笔算不容易出错.
 第三个问题可以用估算. $65\times7$ 的结果肯定比 400 大, 所以能走到.
-你能发现什么规律? 在 $\square$ 里填上合适的数.
-$1\times9+2=11$  $\square\times9+\square=111111$
-$12\times9+3=111$  $\square\times9+\square=1111111$
-$123\times9+4=1111$  $\square\times9+\square=11111111$
-$\square\times9+\square=11111$  $\square\times9+\square=111111111$
+你能发现什么规律? 在 $\sq$ 里填上合适的数.
+$1\times9+2=11$  $\sq\times9+\sq=111111$
+$12\times9+3=111$  $\sq\times9+\sq=1111111$
+$123\times9+4=1111$  $\sq\times9+\sq=11111111$
+$\sq\times9+\sq=11111$  $\sq\times9+\sq=111111111$
 
 ## 练习十六 | 数字编码
 
