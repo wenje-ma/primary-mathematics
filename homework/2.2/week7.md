@@ -16,19 +16,19 @@ $21\div\square=\square$(袋)……$\square$(个)
 $17\div3=\square$(个)……$\square$(个)
 
 3. 把 14 根棒棒糖平均装到 4 个盒子里.
-(图: 竖式 $4\overline{)14}$)
+(图: 竖式 $4\bar{)14}$)
 你能说出竖式中每个数的含义吗?
 
 4. $\square$ 里最大能填几?
 $\square\times6<57$  $\square\times7<43$  $38>\square\times5$
 $\square\times4<31$  $\square\times8<26$  $60>\square\times9$
 
-5. (1) 26 里面最多有 ( ) 个 3. (图: $3\overline{)26}$)
-(2) 27 里面最多有 ( ) 个 5. (图: $5\overline{)27}$)
+5. (1) 26 里面最多有 ( ) 个 3. (图: $3\bar{)26}$)
+(2) 27 里面最多有 ( ) 个 5. (图: $5\bar{)27}$)
 
 6. 试着直接写出下面各题的商.
-$4\overline{)21}$  $2\overline{)19}$  $6\overline{)32}$  $3\overline{)20}$  $6\overline{)51}$  $4\overline{)38}$
-$9\overline{)38}$  $5\overline{)30}$  $8\overline{)33}$  $7\overline{)40}$  $7\overline{)53}$  $9\overline{)80}$
+$4\bar{)21}$  $2\bar{)19}$  $6\bar{)32}$  $3\bar{)20}$  $6\bar{)51}$  $4\bar{)38}$
+$9\bar{)38}$  $5\bar{)30}$  $8\bar{)33}$  $7\bar{)40}$  $7\bar{)53}$  $9\bar{)80}$
 讨论: 怎样能很快想出商?
 
 7. 下面的计算对吗? 把不对的改正过来.
