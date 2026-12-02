@@ -34,7 +34,7 @@
 $\dfrac{1}{3}$ \quad 1.5 \quad $\dfrac{4}{5}$ \quad 2 \quad 3.5 \quad 3.7 \quad $\dfrac{8}{3}$ \quad $\dfrac{13}{10}$
 
 7. 先填空, 再把各数按从小到大的顺序排列起来。
-$\dfrac{2}{7}$ = $\dfrac{\left(\quad\right)}{21}$ \quad $\dfrac{9}{12}$ = $\dfrac{3}{\left(\quad\right)}$ \quad 5÷3 = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad 2 = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$
+$\dfrac{2}{7}$ = $\dfrac{(\quad)}{21}$ \quad $\dfrac{9}{12}$ = $\dfrac{3}{(\quad)}$ \quad 5÷3 = $\dfrac{(\quad)}{(\quad)}$ = $\dfrac{(\quad)}{(\quad)}$ \quad 2 = $\dfrac{(\quad)}{(\quad)}$
 
 8. 下列分数中哪些是最简分数? 把不是最简分数的化成最简分数, 并说一说化简的依据。
 $\dfrac{6}{8}$ \quad $\dfrac{36}{16}$ \quad $\dfrac{10}{21}$ \quad $\dfrac{30}{45}$ \quad $\dfrac{12}{25}$ \quad $\dfrac{5}{7}$ \quad $\dfrac{72}{6}$

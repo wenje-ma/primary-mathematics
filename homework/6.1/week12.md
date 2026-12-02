@@ -28,7 +28,7 @@ $\dfrac{2}{7}$ \quad 5 \quad $\dfrac{1}{3}$ \quad 1 \quad $\dfrac{15}{8}$
 (4) 大牛和小牛的数量比是 4:5, 表示大牛比小牛少 $\dfrac{1}{5}$。(____)
 
 5. 计算下面各题, 怎样简便就怎样计算。
-$\dfrac{5}{7}+\dfrac{5}{6}+\dfrac{2}{7}+\dfrac{1}{6}$ \quad $\dfrac{1}{15}×\left(\dfrac{1}{3}+\dfrac{1}{12}\right)$ \quad $\dfrac{1}{3}÷3+\dfrac{1}{2}$
+$\dfrac{5}{7}+\dfrac{5}{6}+\dfrac{2}{7}+\dfrac{1}{6}$ \quad $\dfrac{1}{15}×(\dfrac{1}{3}+\dfrac{1}{12})$ \quad $\dfrac{1}{3}÷3+\dfrac{1}{2}$
 3.7×$\dfrac{6}{5}$+1.3÷$\dfrac{5}{6}$ \quad $\dfrac{1}{4}$÷(3-$\\dfrac{5}{13}-\dfrac{8}{13}$) \quad 0.5×($\dfrac{3}{5}+\dfrac{6}{25}$)
 
 6. 地球表面海洋面积约为 36000 万平方千米, 占地球表面总面积的 $\dfrac{12}{17}$。地球表面总面积约为多少万平方千米?

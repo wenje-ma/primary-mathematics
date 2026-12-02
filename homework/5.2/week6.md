@@ -3,7 +3,7 @@
 ## 练习十三 | 分数的意义和性质
 
 3. 有 3 杯水。(图: 三个相同的杯子)
-(1) 3 个人平均分, 每人分 $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ 杯, 也就是____杯。
+(1) 3 个人平均分, 每人分 $\dfrac{(\quad)}{(\quad)}$ 杯, 也就是____杯。
 (2) 2 个人平均分, 每人分____杯。
 
 4. 一板药共 10 粒, 每天早、中、晚各吃 1 粒。这板药能吃多少天? (用带分数表示。)
@@ -11,7 +11,7 @@
 5. 在直线上面的□里填上适当的假分数, 直线下面的□里填上适当的带分数。(图: 数轴 0—4, 标出 $\\dfrac{5}{5}$、$\\dfrac{10}{5}$、$\\dfrac{20}{5}$)
 
 6. 把一个图形看作单位"1", 用分数表示各图中的涂色部分。(图: 两组被等分的长方形条)
-$\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad $\dfrac{\left(\quad\right)}{\left(\quad\right)}$
+$\dfrac{(\quad)}{(\quad)}$ \quad $\dfrac{(\quad)}{(\quad)}$
 
 7. 熊的冬眠时间约是睡鼠的几分之几? 睡鼠的冬眠时间约是熊的几分之几? (图: 熊"熊冬眠约 5 个月"; 睡鼠"睡鼠冬眠约 7 个月")
 
@@ -42,26 +42,26 @@ $\dfrac{6}{12}$ \quad $\dfrac{10}{8}$ \quad $\dfrac{3}{6}$ \quad $\dfrac{5}{4}$ 
 (图: 一条数轴, 标出 0、$\\dfrac{1}{2}$、1)
 
 6. 在括号里填上适当的数。
-$\dfrac{1}{3}$ = $\dfrac{\left(\quad\right)}{6}$ \quad $\dfrac{10}{15}$ = $\dfrac{\left(\quad\right)}{3}$ \quad $\dfrac{1}{4}$ = $\dfrac{5}{\left(\quad\right)}$ \quad $\dfrac{12}{28}$ = $\dfrac{\left(\quad\right)}{7}$
+$\dfrac{1}{3}$ = $\dfrac{(\quad)}{6}$ \quad $\dfrac{10}{15}$ = $\dfrac{(\quad)}{3}$ \quad $\dfrac{1}{4}$ = $\dfrac{5}{(\quad)}$ \quad $\dfrac{12}{28}$ = $\dfrac{(\quad)}{7}$
 
 7. 把下面的分数化成分母是 10 而大小不变的分数。
 $\dfrac{3}{2}$ \quad $\dfrac{1}{5}$ \quad $\dfrac{6}{20}$ \quad $\dfrac{24}{30}$ \quad $\dfrac{15}{50}$
 
 8. 涂色表示与给定分数相等的分数。(图: 一个长方形与标有 $\\dfrac{1}{3}$ 的图形; 一条长条与标有 $\\dfrac{1}{4}$ 的图形)
-$\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad $\dfrac{\left(\quad\right)}{\left(\quad\right)}$
+$\dfrac{(\quad)}{(\quad)}$ \quad $\dfrac{(\quad)}{(\quad)}$
 
 9. 在括号里填上适当的数。
-$\dfrac{3}{4}$ = $\dfrac{\left(\quad\right)}{8}$ = $\dfrac{9}{\left(\quad\right)}$
-$\dfrac{7}{10}$ = $\dfrac{14}{\left(\quad\right)}$ = $\dfrac{\left(\quad\right)}{30}$
-$\dfrac{42}{35}$ = $\dfrac{\left(\quad\right)}{5}$ = $\dfrac{12}{\left(\quad\right)}$
-$\dfrac{5}{9}$ = $\dfrac{15}{\left(\quad\right)}$ \quad $\dfrac{8}{24}$ = $\dfrac{\left(\quad\right)}{3}$
+$\dfrac{3}{4}$ = $\dfrac{(\quad)}{8}$ = $\dfrac{9}{(\quad)}$
+$\dfrac{7}{10}$ = $\dfrac{14}{(\quad)}$ = $\dfrac{(\quad)}{30}$
+$\dfrac{42}{35}$ = $\dfrac{(\quad)}{5}$ = $\dfrac{12}{(\quad)}$
+$\dfrac{5}{9}$ = $\dfrac{15}{(\quad)}$ \quad $\dfrac{8}{24}$ = $\dfrac{(\quad)}{3}$
 
 10. 如果一堂课 40 分钟, 五 (1) 班做了 10 分钟的练习, 五 (2) 班做练习的时间占整堂课的 $\dfrac{1}{4}$。哪个班做练习用的时间长?
 
 11. 布置板报。(图: 左侧男生对话框"'知识海洋'占 $\\dfrac{1}{4}$ 版, '生活乐园'占 $\\dfrac{2}{8}$ 版。"; 右侧女生对话框"'科学园地'占 $\\dfrac{4}{16}$ 版, '历史足迹'占 $\\dfrac{2}{16}$ 版, 其余 $\\dfrac{1}{8}$ 版为'开心一刻'。")
 哪些栏目的版面一样大?
 
-12. 2021 年世界 500 强企业排行榜中, 中国上榜企业数量达 145 家。中国上榜企业数量占世界 500 强的 $\dfrac{145}{500}$, 也就是 $\dfrac{\left(\quad\right)}{100}$。
+12. 2021 年世界 500 强企业排行榜中, 中国上榜企业数量达 145 家。中国上榜企业数量占世界 500 强的 $\dfrac{145}{500}$, 也就是 $\dfrac{(\quad)}{100}$。
 
 13. 一个分数的分母不变, 分子乘 3, 这个分数的大小有什么变化? 如果分子不变, 分母除以 5 呢?
 

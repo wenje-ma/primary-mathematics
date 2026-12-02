@@ -33,8 +33,8 @@ $\dfrac{1}{7}-\dfrac{1}{8}$ \quad $\dfrac{1}{8}+\dfrac{1}{9}$ \quad $\dfrac{1}{2
 ## 练习二十五 | 分数的加法和减法
 
 1. 计算。
-$\dfrac{4}{3}-\left(\dfrac{2}{5}+\dfrac{3}{10}\right)$ \quad $\dfrac{5}{7}+\dfrac{1}{4}-\dfrac{9}{14}$ \quad $\dfrac{3}{4}+\dfrac{3}{6}-\dfrac{5}{8}$
-$\dfrac{5}{9}+\left(\dfrac{3}{4}-\dfrac{1}{2}\right)$ \quad $\dfrac{1}{3}+\dfrac{2}{10}-\dfrac{8}{5}$ \quad $\dfrac{3}{5}-\left(\dfrac{2}{15}+\dfrac{1}{3}\right)$
+$\dfrac{4}{3}-(\dfrac{2}{5}+\dfrac{3}{10})$ \quad $\dfrac{5}{7}+\dfrac{1}{4}-\dfrac{9}{14}$ \quad $\dfrac{3}{4}+\dfrac{3}{6}-\dfrac{5}{8}$
+$\dfrac{5}{9}+(\dfrac{3}{4}-\dfrac{1}{2})$ \quad $\dfrac{1}{3}+\dfrac{2}{10}-\dfrac{8}{5}$ \quad $\dfrac{3}{5}-(\dfrac{2}{15}+\dfrac{1}{3})$
 
 2. 小明用一根 1 m 长的铁丝围成一个三角形, 量得三角形的两条边长分别为 $\dfrac{1}{4}$ m、$\dfrac{3}{8}$ m, 第三条边长多少米? 这是一个什么三角形?
 
@@ -49,11 +49,11 @@ $\dfrac{1}{2}$ ○ $\dfrac{4}{7}$ ○ $\dfrac{3}{7}$ = $\dfrac{1}{2}$ ○ ($\dfr
 6. 一杯纯果汁, 小明喝了 $\dfrac{1}{3}$ 杯后, 兑满水又喝了一半。小明一共喝了多少杯纯果汁? 多少杯水?
 
 7. 在括号里填上适当的数, 使等式成立。
-$\dfrac{1}{2}+\dfrac{1}{4}$ = $\dfrac{\left(\quad\right)}{4}+\dfrac{1}{2}$
-$\dfrac{1}{6}+\dfrac{1}{10}+\dfrac{9}{10}$ = $\dfrac{1}{6}+\left(\dfrac{1}{10}+\dfrac{\left(\quad\right)}{\left(\quad\right)}\right)$
-($\dfrac{1}{12}+\dfrac{1}{4}$)+($\dfrac{5}{12}+\dfrac{3}{4}$) = ($\dfrac{1}{12}+\dfrac{\left(\quad\right)}{\left(\quad\right)}$)+($\dfrac{\left(\quad\right)}{\left(\quad\right)}+\dfrac{1}{4}$)
+$\dfrac{1}{2}+\dfrac{1}{4}$ = $\dfrac{(\quad)}{4}+\dfrac{1}{2}$
+$\dfrac{1}{6}+\dfrac{1}{10}+\dfrac{9}{10}$ = $\dfrac{1}{6}+(\dfrac{1}{10}+\dfrac{(\quad)}{(\quad)})$
+($\dfrac{1}{12}+\dfrac{1}{4}$)+($\dfrac{5}{12}+\dfrac{3}{4}$) = ($\dfrac{1}{12}+\dfrac{(\quad)}{(\quad)}$)+($\dfrac{(\quad)}{(\quad)}+\dfrac{1}{4}$)
 
-8. $\dfrac{1}{2}-\dfrac{1}{3}$ = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad $\dfrac{1}{3}-\dfrac{1}{4}$ = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$ \quad $\dfrac{1}{4}-\dfrac{1}{5}$ = $\dfrac{\left(\quad\right)}{\left(\quad\right)}$
+8. $\dfrac{1}{2}-\dfrac{1}{3}$ = $\dfrac{(\quad)}{(\quad)}$ \quad $\dfrac{1}{3}-\dfrac{1}{4}$ = $\dfrac{(\quad)}{(\quad)}$ \quad $\dfrac{1}{4}-\dfrac{1}{5}$ = $\dfrac{(\quad)}{(\quad)}$
 你能发现什么? 用你的发现计算下面这道题。
 $\dfrac{1}{2}+\dfrac{1}{6}+\dfrac{1}{12}+\dfrac{1}{20}$
 

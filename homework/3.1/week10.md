@@ -60,7 +60,7 @@
 6. 比一比.
 $\frac59\bigcirc\frac49$  $\frac15\bigcirc\frac12$
 
-7. 我吃 $\frac{\left(\,\right)}{\left(\,\right)}$; 我吃 $\frac{\left(\,\right)}{\left(\,\right)}$; 我吃 $\frac{\left(\,\right)}{\left(\,\right)}$; 剩下 $\frac{\left(\,\right)}{\left(\,\right)}$.
+7. 我吃 $\frac{(\,)}{(\,)}$; 我吃 $\frac{(\,)}{(\,)}$; 我吃 $\frac{(\,)}{(\,)}$; 剩下 $\frac{(\,)}{(\,)}$.
 ( ) > ( ) > ( )
 
 8. 涂色部分是整个图形的几分之几?
