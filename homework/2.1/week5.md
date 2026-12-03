@@ -48,23 +48,23 @@
 乘法算式: 或 乘法算式: 或
 
 3. 把加法算式写成乘法算式.
-$4+4+4=\sq\times\sq$  $3+3+3+3=\sq\times\sq$
-$6+6+6+6=\sq\times\sq$  $4+4+4+4+4=\sq\times\sq$
-$2+2+2+2+2=\sq\times\sq$  $5+5=\sq\times\sq$
+$4+4+4=\square\times\square$  $3+3+3+3=\square\times\square$
+$6+6+6+6=\square\times\square$  $4+4+4+4+4=\square\times\square$
+$2+2+2+2+2=\square\times\square$  $5+5=\square\times\square$
 
 4. 读一读.
 $4\times5$  $6\times3$  $5\times2$  $2\times4$  $5\times6$  $3\times3$  $6\times4$
 
 5. (图: 5 只熊猫、4 只企鹅)
 ( ) 个 ( ); ( ) 个 ( )
-乘法算式: $\sq\times\sq$  乘法算式: $\sq\times\sq$
-读作: $\sq$ 乘 $\sq$  读作: $\sq$ 乘 $\sq$
+乘法算式: $\square\times\square$  乘法算式: $\square\times\square$
+读作: $\square$ 乘 $\square$  读作: $\square$ 乘 $\square$
 
 6. (1) 3 个 8 相加, 和是 ( ).
 (2) 一个乘数是 8, 另一个乘数是 3, 积是 ( ).
 
 7. 每盘有 ( ) 个, 有 ( ) 盘, 一共 ( ) 个.
-$\sq\times\sq=\sq$
+$\square\times\square=\square$
 (图: 三盘青枣)
 
 8. 每组画 5 个 $\bigtriangleup$, 画 3 组.

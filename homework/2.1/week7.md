@@ -12,7 +12,7 @@ $2\times2+4=$  $3\times3-7=$  $4\times3-2=$
 (图: 两组合唱队)
 一共有多少人? 一共有多少人?
 
-5. 哪个图形中 $\sq$ 的个数多? 说说你是怎样比较的.
+5. 哪个图形中 $\square$ 的个数多? 说说你是怎样比较的.
 (图: 两个方格图形)
 
 ## 练习十三 | 6 的乘法口诀
@@ -28,9 +28,9 @@ $2\times6+5=$  $3\times6-7=$  $3\times6-3=$
 
 4. (图: 6 支笔、6 摞本子)
 ? 支  ? 本
-$\sq\bigcirc\sq=\sq$( )  $\sq\bigcirc\sq=\sq$( )
+$\square\bigcirc\square=\square$( )  $\square\bigcirc\square=\square$( )
 
-5. 1 只 $\sq$ 6 条腿, 3 只 $\sq$ ( ) 条腿, 6 只 $\sq$ ( ) 条腿.
+5. 1 只 $\square$ 6 条腿, 3 只 $\square$ ( ) 条腿, 6 只 $\square$ ( ) 条腿.
 
 6. 看谁算得都对.
 $3\times6=$  $1\times6=$  $6\times6=$

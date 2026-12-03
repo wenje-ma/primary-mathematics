@@ -4,7 +4,7 @@
 
 12. 把一条绸带平均分成 3 份.
 (图: 长 12 米的绸带) ? 米  ? 米
-$\sq\bigcirc\sq=\sq$( )
+$\square\bigcirc\square=\square$( )
 
 ## 练习五 | 表内除法 (一)
 
@@ -13,18 +13,18 @@ $\sq\bigcirc\sq=\sq$( )
 (图: 12 筒茶叶)
 ? 个盒子  ? 筒  ? 筒
 
-2. 学校买来 15 个 $\sq$.
+2. 学校买来 15 个 $\square$.
 (1) 每个班分 3 个, 可以分给几个班?
 (2) 平均分给 5 个班, 每个班分几个?
 
-3. (1) 8 张 $\sq$, 送给每户人家 2 张, 可以送几户?
-(2) 8 张 $\sq$, 用去 2 张, 还剩几张?
+3. (1) 8 张 $\square$, 送给每户人家 2 张, 可以送几户?
+(2) 8 张 $\square$, 用去 2 张, 还剩几张?
 
 4. (1) 36 里面有 ( ) 个 6.
 (2) 把 20 个 $\bullet$ 平均分成 5 份, 每份是 ( ) 个.
 
-5. (1) 一个中国结上需要 6 个 $\sq$, 要编 5 个中国结, 需要多少个 $\sq$?
-(2) 18 个 $\sq$ 够做几个左边这样的中国结?
+5. (1) 一个中国结上需要 6 个 $\square$, 要编 5 个中国结, 需要多少个 $\square$?
+(2) 18 个 $\square$ 够做几个左边这样的中国结?
 (图: 中国结)
 
 6. 填表.
@@ -39,15 +39,15 @@ $24\bigcirc6=18$  $25\bigcirc5=30$  $6\bigcirc4=24$
 $20\bigcirc5=4$  $3\bigcirc3=9$  $15\bigcirc3=5$
 
 8. (1) 每个花盆里有 3 棵多肉植物, 6 个花盆里共有 ( ) 棵.
-$\sq\bigcirc\sq=\sq$
+$\square\bigcirc\square=\square$
 (2) 18 棵多肉植物平均种在 6 个花盆里, 每个花盆里种 ( ) 棵.
-$\sq\bigcirc\sq=\sq$
+$\square\bigcirc\square=\square$
 (3) 18 棵多肉植物, 每 3 棵种在一个花盆里, 需要 ( ) 个花盆.
-$\sq\bigcirc\sq=\sq$
+$\square\bigcirc\square=\square$
 
-9. 被 $\sq$ 盖住的数分别是几?
-$12\div\sq=3$  $\sq\div3=6$  $16\div4=\sq$
-$\sq\times5=20$  $6\times\sq=36$  $2\times\sq=10$
+9. 被 $\square$ 盖住的数分别是几?
+$12\div\square=3$  $\square\div3=6$  $16\div4=\square$
+$\square\times5=20$  $6\times\square=36$  $2\times\square=10$
 
 ## 整理和复习 | 表内除法 (一)
 

@@ -27,7 +27,7 @@ $8\times5=$  $9\times4=$  $15\times3=$
 四五 ( )  二五 ( )
 
 2. (图: 三把香蕉, 每把 5 根)
-$\sq\times\sq=\sq$
+$\square\times\square=\square$
 口诀:
 
 3. 每头大象运 2 根木头, 5 头大象运 ( ) 根木头.
@@ -55,7 +55,7 @@ $5\times1=$  $5\times5=$  $4\times5=$  $2\times5=$
 $2+2=$  $3+1=$  $5+3=$  $3+3=$
 
 4. (图: 4 行 3 列共 12 个柿子)
-$\sq\times\sq=\sq$
+$\square\times\square=\square$
 口诀:
 
 5. 连出小动物的过河路线.

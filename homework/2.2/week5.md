@@ -17,7 +17,7 @@ $32\div8=4$, 下一步走 $28\div4$.
 
 7. (图: 两个方框, 标 $\div9$、$\div8$、$\div6$、$\div5$ 与 $\times6$、$\div4$、$\div6$、$\times3$、$\div3$, 左侧为 27, 56, 35 与 4, 28, 54)
 
-8. 在 $\sq$ 里填 "+""-""$\times$" 或 "$\div$".
+8. 在 $\square$ 里填 "+""-""$\times$" 或 "$\div$".
 $8\bigcirc2=6$  $4\bigcirc9=36$  $27\bigcirc3=30$  $27\bigcirc3=9$
 $42\bigcirc6=7$  $8\bigcirc2=4$  $12\bigcirc4=8$  $5\bigcirc4=20$
 
@@ -40,7 +40,7 @@ $45+9=$  $3\times7=$  $32\div8=$  $56\div8=$
 
 2. 算出结果, 然后按从小到大的顺序排列.
 $54\div9$  $18\div6$  $40\div8$  $45\div5$  $63\div9$  $56\div7$  $36\div9$
-$\sq<\sq<\sq<\sq<\sq<\sq<\sq$
+$\square<\square<\square<\square<\square<\square<\square$
 
 3. (图: 5 元 / 盒的冰淇淋、2 元 / 根的矿泉水、? 元 / 瓶的果汁)
 (1) 30 元一共可以买多少盒冰淇淋?

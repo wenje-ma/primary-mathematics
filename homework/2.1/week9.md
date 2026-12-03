@@ -31,7 +31,7 @@ $4\times7-7=$  $7\times7-7=$  $5\times7-7=$
 (图: 花瓣图, 中心 $8\times$, 花瓣上 1, 2, 3, 4, 5, 6, 7, 8)
 
 2. (图: 4 盒鸡蛋, 每盒 8 个)
-$\sq\times\sq=\sq$
+$\square\times\square=\square$
 
 3. $4\times8=$  $2\times8=$  $6\times8=$  $7\times6=$
 $5\times8=$  $7\times8=$  $3\times8=$  $7\times5=$
@@ -67,5 +67,5 @@ $7\times8-8=$  $8\times4-8=$  $4\times8+8=$
 ## 练习十九 | 解决问题
 
 1. (图: 6 张 7 角的邮票; 6 枝 8 角的花)
-$\sq\times\sq=\sq$(角) = $\sq$ 元 $\sq$ 角
-$\sq\times\sq=\sq$(角) = $\sq$ 元 $\sq$ 角
+$\square\times\square=\square$(角) = $\square$ 元 $\square$ 角
+$\square\times\square=\square$(角) = $\square$ 元 $\square$ 角

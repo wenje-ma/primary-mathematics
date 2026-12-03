@@ -3,9 +3,9 @@
 ## 练习四 | 20 以内的退位减法
 
 9. (1) 树上和树下共有 13 只猴子, 树上有 4 只, 树下有几只?
-$\sq\bigcirc\sq=\sq$(只)
+$\square\bigcirc\square=\square$(只)
 (2) 猴子们一共摘了 13 个桃子, 吃了 9 个, 还剩几个?
-$\sq\bigcirc\sq=\sq$(个)
+$\square\bigcirc\square=\square$(个)
 
 10. 小兔可以选哪两颗白菜? 算一算, 连一连.
 我要选差是 5 的两棵白菜.
@@ -16,12 +16,12 @@ $\sq\bigcirc\sq=\sq$(个)
 1. 每人写 14 个字.
 我已经写了 7 个字. 我还要写 6 个字.
 小冰还要写几个字? 小方已经写了几个字?
-$\sq\bigcirc\sq=\sq$( )  $\sq\bigcirc\sq=\sq$( )
+$\square\bigcirc\square=\square$( )  $\square\bigcirc\square=\square$( )
 (图: 写字的小冰与小方)
 
-2. 一共有 15 个 $\sq$, 5 个 $\bigtriangleup$. 我用 6 个 $\sq$ 搭了一个正方体.
-还剩几个 $\sq$?
-$\sq\bigcirc\sq=\sq$( )
+2. 一共有 15 个 $\square$, 5 个 $\bigtriangleup$. 我用 6 个 $\square$ 搭了一个正方体.
+还剩几个 $\square$?
+$\square\bigcirc\square=\square$( )
 (图: 搭积木的小朋友)
 
 3. $11-2=$  $8+6=$  $16-8=$  $13-4=$
@@ -34,17 +34,17 @@ $13-4\bigcirc4$  $15-7\bigcirc8$  $16-8\bigcirc9$
 $12-5\bigcirc7$  $11-6\bigcirc6$  $14-9\bigcirc5$
 
 5. 我上午摘了 13 箱, 下午摘了 8 箱. 李叔叔上午比下午多摘了几箱?
-$\sq\bigcirc\sq=\sq$( )
+$\square\bigcirc\square=\square$( )
 (图: 搬箱子的李叔叔)
 
 6. 连一连 ($7+6$, $8+4$, $9+8$, $6+9$ 与 12, 13, 15, 17; $12-6$, $13-5$, $15-8$, $15-6$ 与 9, 6, 7, 8).
 
 7. 我采了 12 朵花的花蜜. 我采了 3 朵花的花蜜. 飞飞比甜甜少采了几朵花的花蜜?
-$\sq\bigcirc\sq=\sq$( )
+$\square\bigcirc\square=\square$( )
 (图: 甜甜与飞飞两只蜜蜂)
 
 8. 我只有 5 个松果. 我有 17 个松果. 我有 8 个松果.
-(1) 小北比小西多几个松果? $\sq\bigcirc\sq=\sq$( )
+(1) 小北比小西多几个松果? $\square\bigcirc\square=\square$( )
 (2) 你还能提出其他数学问题并解答吗?
 (图: 皮皮、小北、小西三只松鼠)
 
@@ -60,8 +60,8 @@ $\sq\bigcirc\sq=\sq$( )
 小丽得了 12 条.
 小丽比小林多得了几朵?
 想一想: 知道了哪些信息? 要解决什么问题? 用什么方法解答?
-$\sq\bigcirc\sq=\sq$( )
-口答: 小丽比小林多得了一 $\sq$ 朵.
+$\square\bigcirc\square=\square$( )
+口答: 小丽比小林多得了一 $\square$ 朵.
 
 ## 练习六 | 20 以内的退位减法
 
@@ -76,8 +76,8 @@ $15-6=$  $7+9=$  $15-7=$  $14-5=$
 $6+6=$  $12-5=$  $14-6=$  $12-9=$
 
 4. (图: 一箱物品 11 个、一把彩笔 13 支)
-$\sq-\sq=\sq$( )  $\sq-\sq=\sq$( )
+$\square-\square=\square$( )  $\square-\square=\square$( )
 
 5. 小月和小军一起折了 14 只纸船, 其中黄色的有 6 只. 小军折了 8 只, 小月折了几只?
-$\sq\bigcirc\sq=\sq$( )
+$\square\bigcirc\square=\square$( )
 (图: 一盘纸船)

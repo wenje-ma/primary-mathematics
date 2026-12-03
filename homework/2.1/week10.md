@@ -39,11 +39,11 @@ $5\times9+9=$  $9\times3+9=$  $9\times9-9=$
 $7\times9-9=$  $9\times5-9=$  $7\times9+9=$
 你发现了什么?
 
-7. (1) (图: 6 条鱼) $\sq\times\sq=\sq$  $\sq\times\sq=\sq$
-(2) (图: 8 摞书) $\sq\times\sq=\sq$
+7. (1) (图: 6 条鱼) $\square\times\square=\square$  $\square\times\square=\square$
+(2) (图: 8 摞书) $\square\times\square=\square$
 
 8. (图: 一排 9 棵树, 间隔 5 米) ? 米
-$\sq\times\sq=\sq$( )
+$\square\times\square=\square$( )
 
 9. 从 "一七得七" 背到 "九九八十一".
 
@@ -53,7 +53,7 @@ $\sq\times\sq=\sq$( )
 (2) 你还能提出其他用乘法解决的问题并解答吗?
 
 11. 按规律填一填.
-10, 19, 28, $\sq$, $\sq$, $\sq$, $\sq$, $\sq$, $\sq$.
+10, 19, 28, $\square$, $\square$, $\square$, $\square$, $\square$, $\square$.
 
 12. 两个小组给树浇水. 第一小组有 7 名同学, 每人浇了 9 棵树, 第一小组一共浇了多少棵树? 第二小组比第一小组多浇了 7 棵树, 第二小组一共浇了多少棵树?
 
